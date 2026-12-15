@@ -21,7 +21,8 @@ I'm a backend-focused software engineer. I build scalable **Java / Spring Boot m
 - 🚢 Took a decision-engine microservice from thesis to production on **Elasticsearch, MongoDB, Keycloak, GitLab CI and GKE**
 - 🤖 Led my team's adoption of **agentic AI workflows** and mentored an intern whose RAG project was shortlisted in their university's top 3
 - 🎲 Building **Umbra Loom**, a gacha auto-battler, end to end in my spare time: Spring Boot game server, React admin console, Godot mobile client
-- 🎓 Software engineering degree from the **International Institute of Technology** (GPA 3.7/4, highest honors), where I also taught Agile and Spring Boot in 2025
+- 👨‍🏫 **University lecturer at the International Institute of Technology (IIT)**: this year I'm teaching **Distributed Application Development (microservices architecture)**. In 2025 I ran Agile and Spring Boot workshops there.
+- 🎓 Software engineering degree from IIT (GPA 3.7/4, highest honors)
 
 ---
 
