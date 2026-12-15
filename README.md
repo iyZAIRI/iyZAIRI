@@ -20,7 +20,7 @@ I'm a backend-focused software engineer. I build scalable **Java / Spring Boot m
 - 📊 Built **BigQuery**-backed Angular and Spring Boot dashboards that made data processing **50% faster**
 - 🚢 Took a decision-engine microservice from thesis to production on **Elasticsearch, MongoDB, Keycloak, GitLab CI and GKE**
 - 🤖 Led my team's adoption of **agentic AI workflows** and mentored an intern whose RAG project was shortlisted in their university's top 3
-- 🎲 Building a **gacha auto-battler** end to end in my spare time: Spring Boot game server, React admin console, Godot mobile client
+- 🎲 Building **Umbra Loom**, a gacha auto-battler, end to end in my spare time: Spring Boot game server, React admin console, Godot mobile client
 - 🎓 Software engineering degree from the **International Institute of Technology** (GPA 3.7/4, highest honors), where I also taught Agile and Spring Boot in 2025
 
 ---
@@ -46,7 +46,7 @@ I'm a backend-focused software engineer. I build scalable **Java / Spring Boot m
 
 | Project | What it is | Built with |
 |---|---|---|
-| ⚔️ **Gacha auto-battler** <sub>(in development · private)</sub> | A full mobile game stack built from scratch:<br/>• **Game server:** a server-authoritative battle engine with a speed-based action gauge, skills, ultimates, passives and **elemental reactions**; a gacha with banners and **pity**; story mode, energy and character leveling. PostgreSQL schema managed with **35 Flyway migrations**, Redis, and Firebase auth<br/>• **Admin console:** design characters, banners and reaction tables without touching code<br/>• **Client:** a portrait-first **Godot 4** app with its own design system, getting master data from the server as SQLite | ![Java](https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![Godot](https://img.shields.io/badge/Godot_4-478CBF?logo=godotengine&logoColor=white) |
+| 🧵 **Umbra Loom** <sub>(in development · private)</sub><br/>[see screenshots ↓](#-umbra-loom-sneak-peek) | A gacha auto-battler mobile game, built from scratch:<br/>• **Game server:** a server-authoritative battle engine with a speed-based action gauge, skills, ultimates, passives and **elemental reactions**; a gacha with banners and **pity**; story mode, energy and character leveling. PostgreSQL schema managed with **35 Flyway migrations**, Redis, and Firebase auth<br/>• **Admin console:** design characters, banners and reaction tables without touching code<br/>• **Client:** a portrait-first **Godot 4** app with its own design system, getting master data from the server as SQLite | ![Java](https://img.shields.io/badge/Java_21-ED8B00?logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_Boot_3.5-6DB33F?logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB) ![Godot](https://img.shields.io/badge/Godot_4-478CBF?logo=godotengine&logoColor=white) |
 | 🎮 **Celestia Monsters** <sub>(released mobile game · backend · private)</sub> | I led a team of 4 building the backend of a mobile game: **1,000+ downloads, 50% 30-day retention and $2K revenue in its first month**. I also set up GitHub Actions and Docker CI/CD, **OpenTelemetry** tracing (Jaeger, OpenObserve) and automated Firestore backups. | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?logo=firebase&logoColor=black) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?logo=opentelemetry&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) |
 | 🐉 **[KoluluBot](https://github.com/nnguyen259/KoluluBot)** | A Discord bot for the Granblue Fantasy community, serving **5,000+ users** with real-time game data from APIs and scrapers. Runs on Docker/GCP with **99.9% uptime**. | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![discord.py](https://img.shields.io/badge/discord.py-5865F2?logo=discord&logoColor=white) ![GCP](https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white) |
 | 📦 **[Karrio](https://github.com/karrioapi/karrio)** <sub>(open source)</sub> | Contributed to a universal shipping API: added **Chronopost** as a new carrier, with XML parsing, a gateway adapter and rate/tracking/label endpoints in the Python SDK, at **95% test coverage**. | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![XML](https://img.shields.io/badge/XML-005FAD?logo=xml&logoColor=white) |
@@ -54,6 +54,15 @@ I'm a backend-focused software engineer. I build scalable **Java / Spring Boot m
 | ✅ **[tasks-manager](https://github.com/iyZAIRI/tasks-manager)** | A full-stack task manager: Angular, an Express REST API with Swagger docs, and MongoDB, behind Nginx and orchestrated with Docker Compose. | ![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) |
 | 🏦 **[Bank-Account-Manager](https://github.com/iyZAIRI/Bank-Account-Manager)** | A secured banking web app built on Spring Boot 3, Spring Security and JPA. | ![Java](https://img.shields.io/badge/Java_17-ED8B00?logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white) |
 | 🧮 **[IEEEXtreme24-IIT-Prep](https://github.com/iyZAIRI/IEEEXtreme24-IIT-Prep)** | Solutions to the IEEEXtreme 18 (2024) preparation contest, in C++ and Python. | ![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) |
+
+### 🧵 Umbra Loom: sneak peek
+
+<p align="center">
+  <img src="assets/umbra-loom-splash.png" width="260" alt="Umbra Loom splash screen" />
+  &nbsp;&nbsp;
+  <img src="assets/umbra-loom-hub.png" width="260" alt="Umbra Loom hub screen" />
+</p>
+<p align="center"><sub><i>Early work-in-progress builds (Godot 4). The current version looks better.</i></sub></p>
 
 <details>
 <summary>🎓 <b>University projects</b></summary>
@@ -88,8 +97,7 @@ I'm a backend-focused software engineer. I build scalable **Java / Spring Boot m
 ### 🤝 Let's connect
 
 <p align="center">
-  <!-- Replace YOUR-HANDLE with your LinkedIn profile handle -->
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/iyed-zairi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/iyZAIRI"><img src="https://img.shields.io/badge/GitHub-iyZAIRI-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
 
